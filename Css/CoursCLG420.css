@@ -1,0 +1,59 @@
+:root {
+    --duration: 0.75s;
+    --detailsPadding: 25px;
+    interpolate-size: allow-keywords;
+}
+
+summary {
+    cursor: pointer;
+    background-color: lightgrey;
+    border-radius: 6px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    height: 50px;
+    font-size: 25px;
+    padding-top: 10px;
+    padding-left: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+
+    /* À compléter */
+    &::marker {
+        font-size: 1.0em;
+    }
+}
+
+details {
+    div {
+        /* À compléter */
+        font-size: 23px;
+        margin-left: 25px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    span {
+        /* À compléter */
+        font-family: monospace;
+        font-weight: bold;
+        color: blue;
+        font-size: 20px;
+        margin-right: 15px;
+    }
+
+    &::details-content {
+        opacity: 0;
+        block-size: 0;
+        overflow-y: clip;
+        transition:
+            /* paramètres de l'animation */
+            content-visibility var(--duration) allow-discrete,
+            opacity var(--duration),
+            block-size var(--duration);
+    }
+
+    &[open]::details-content {
+        opacity: 1;
+        block-size: auto;
+    }
+}

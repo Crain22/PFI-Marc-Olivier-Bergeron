@@ -1,0 +1,52 @@
+.monthBox {
+    flex: auto;
+    border: 1px solid grey;
+    width: 250px;
+    height: 250px;
+}
+
+.textMonth {
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-bottom: 10px;
+}
+
+.textDay {
+    text-align: end;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-bottom: 10px;
+}
+
+.numberDay {
+    text-align: end;
+    font-size: 15px;
+    padding-bottom: 10px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 10px;
+}
+
+.containerDay {
+    display: grid;
+    grid-template-columns: 35px 35px 35px 35px 35px 35px 35px;
+}
+
+.specialDay {
+    cursor: pointer;
+    color: darkorange;
+}
+
+@media (max-width:530px) {
+    .containerDay {
+        display: grid;
+        grid-template-columns: 55px 55px 55px 55px 55px 55px 55px;
+    }
+}
