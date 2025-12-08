@@ -6,7 +6,7 @@
     aspect-ratio: 1/1;
     cursor: pointer;
     border-radius: 6px;
-    min-width: 165px;
+    min-width: 170px;
 
     &:hover {
         scale: 1.05;
@@ -20,13 +20,35 @@
     display: flex;
     gap: 10px;
     flex-wrap: wrap;
+    flex-direction: row;
 }
 
+@media (max-width:1100px) {
+    .imageFrame {
+        min-width: 167px;
+    }
+}
+
+@media (max-width:900px) {
+    .imageFrame {
+        min-width: 161px;
+    }
+}
+
+@media (max-width:700px) {
+    .imageFrame {
+        min-width: 151px;
+    }
+}
 
 @media (max-width:500px) {
     .imageFrame {
-        margin: auto;
-        min-width: 190px;
+        min-width: 224px;
+    }
+}
 
+@media (max-width:485px) {
+    .imageFrame {
+        min-width: 187px;
     }
 }
