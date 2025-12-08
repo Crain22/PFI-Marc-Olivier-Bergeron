@@ -6,7 +6,7 @@
     aspect-ratio: 1/1;
     cursor: pointer;
     border-radius: 6px;
-    min-width: 170px;
+    min-width: 167px;
 
     &:hover {
         scale: 1.05;

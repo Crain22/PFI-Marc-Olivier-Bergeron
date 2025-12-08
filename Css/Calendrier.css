@@ -44,7 +44,7 @@
     color: darkorange;
 }
 
-@media (max-width:530px) {
+@media (max-width:533px) {
     .containerDay {
         display: grid;
         grid-template-columns: 55px 55px 55px 55px 55px 55px 55px;
