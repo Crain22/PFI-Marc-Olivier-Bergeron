@@ -33,7 +33,6 @@
     .main {
         flex: auto;
         min-height: 5vh;
-        border: 1px solid black;
     }
 
     .scroll {
