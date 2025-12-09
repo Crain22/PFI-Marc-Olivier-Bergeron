@@ -44,9 +44,16 @@
     color: darkorange;
 }
 
-@media (max-width:533px) {
+@media (max-width:531px) {
     .containerDay {
         display: grid;
         grid-template-columns: 55px 55px 55px 55px 55px 55px 55px;
+    }
+}
+
+@media (max-width:450px) {
+    .containerDay {
+        display: grid;
+        grid-template-columns: 45px 45px 45px 45px 45px 45px 45px;
     }
 }
